@@ -1,3 +1,4 @@
+from adapters.database.base import Base
 from adapters.database.db_session import (
     AsyncSessionLocal,
     SyncSessionLocal,
@@ -9,6 +10,7 @@ from adapters.database.db_session import (
 
 __all__ = [
     "AsyncSessionLocal",
+    "Base",
     "SyncSessionLocal",
     "async_engine",
     "get_async_session",
